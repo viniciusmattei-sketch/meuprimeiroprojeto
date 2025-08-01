@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+body{
+    background-color: black;
+}
+h1{
+    color: rgba(4, 0, 255, 0.705);
+    font-size: 60px;
+    text-align: center;
+    font-family: Quicksand;
+}
+p{
+    color: rgb(100, 2, 2);
+    font-size: 60px;
+    text-align: center;
+}
+img{
+    width: 25%;
+    margin-left: 680px;
+}
